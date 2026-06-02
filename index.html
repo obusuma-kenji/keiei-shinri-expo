@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>経営心理士EXPO｜体験型講座ガイド</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css">
+
+    <style>
+      html, body {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        min-height: 100%;
+        background:
+          radial-gradient(circle at top, rgba(14, 103, 96, 0.35), transparent 38%),
+          linear-gradient(180deg, #001014 0%, #001b1e 55%, #001014 100%);
+        color: #ffffff;
+        font-family: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
+      }
+
+      body {
+        overflow-x: hidden;
+        text-align: center;
+      }
+
+      .keiei-page-wrap {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 34px 16px 56px;
+      }
+
+      .keiei-hero {
+        max-width: 960px;
+        margin: 0 auto 22px;
+        text-align: center;
+      }
+
+      .keiei-hero h1 {
+        margin: 0 0 14px;
+        font-size: 30px;
+        font-weight: 900;
+        letter-spacing: 0.06em;
+        line-height: 1.35;
+      }
+
+      .keiei-hero p {
+        margin: 6px 0;
+        font-size: 15px;
+        line-height: 1.8;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      /*
+        Unity標準テンプレートの style.css は #unity-container を absolute 配置にします。
+        そのままだとCTAカードとUnity画面が重なるため、ここで通常配置に戻します。
+      */
+      #unity-container.unity-desktop {
+        position: relative !important;
+        left: auto !important;
+        top: auto !important;
+        transform: none !important;
+        width: 844px !important;
+        height: auto !important;
+        margin: 22px auto 26px !important;
+      }
+
+      #unity-canvas {
+        display: block;
+        width: 844px !important;
+        height: 390px !important;
+        margin: 0 auto;
+        background: #000000;
+      }
+
+      #unity-footer {
+        position: relative !important;
+        width: 844px !important;
+        margin: 0 auto !important;
+      }
+
+      .keiei-cta-area {
+        width: 100%;
+        max-width: 844px;
+        margin: 22px auto 0;
+        box-sizing: border-box;
+        text-align: center;
+      }
+
+      .keiei-cta-card {
+        background: linear-gradient(135deg, #07363a, #0b655f);
+        color: #ffffff;
+        border-radius: 18px;
+        padding: 28px 22px 30px;
+        box-shadow: 0 18px 42px rgba(0, 0, 0, 0.30);
+        border: 1px solid rgba(255, 255, 255, 0.20);
+      }
+
+      .keiei-cta-lead {
+        margin: 0 0 14px;
+        font-size: 22px;
+        font-weight: 900;
+        letter-spacing: 0.05em;
+        line-height: 1.5;
+      }
+
+      .keiei-cta-sub {
+        margin: 0 0 22px;
+        font-size: 15px;
+        line-height: 1.9;
+        color: rgba(255, 255, 255, 0.92);
+      }
+
+      .keiei-cta-button {
+        display: inline-block;
+        min-width: 280px;
+        background: linear-gradient(180deg, #ffb11b, #f09a00);
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: 900;
+        padding: 15px 42px;
+        border-radius: 999px;
+        box-shadow: 0 7px 0 #9d6500, 0 12px 24px rgba(0, 0, 0, 0.28);
+        transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+      }
+
+      .keiei-cta-button:hover {
+        transform: translateY(2px);
+        box-shadow: 0 5px 0 #9d6500, 0 10px 20px rgba(0, 0, 0, 0.24);
+        filter: brightness(1.04);
+      }
+
+      .keiei-cta-note {
+        margin: 16px 0 0;
+        font-size: 12px;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.80);
+      }
+
+      @media (max-width: 900px) {
+        .keiei-page-wrap {
+          padding: 24px 10px 44px;
+        }
+
+        .keiei-hero h1 {
+          font-size: 24px;
+        }
+
+        #unity-container.unity-desktop,
+        #unity-footer {
+          width: 100% !important;
+          max-width: 844px !important;
+        }
+
+        #unity-canvas {
+          width: 100% !important;
+          max-width: 844px !important;
+          height: auto !important;
+          aspect-ratio: 844 / 390;
+        }
+
+        .keiei-cta-card {
+          padding: 24px 16px 26px;
+        }
+
+        .keiei-cta-lead {
+          font-size: 18px;
+        }
+
+        .keiei-cta-sub {
+          font-size: 14px;
+        }
+
+        .keiei-cta-button {
+          min-width: 0;
+          width: 100%;
+          box-sizing: border-box;
+          font-size: 17px;
+          padding: 14px 18px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="keiei-page-wrap">
+      <header class="keiei-hero">
+        <h1>経営心理士EXPO</h1>
+        <p>7つの展示ブースを回りながら、経営心理士講座の全体像を体験できます。</p>
+        <p>画面を一度クリックしてから、WASD・マウス・Eキーで操作してください。</p>
+      </header>
+
+      <div id="unity-container" class="unity-desktop">
+        <canvas id="unity-canvas" width="844" height="390" tabindex="-1"></canvas>
+        <div id="unity-loading-bar">
+          <div id="unity-logo"></div>
+          <div id="unity-progress-bar-empty">
+            <div id="unity-progress-bar-full"></div>
+          </div>
+        </div>
+        <div id="unity-warning"> </div>
+        <div id="unity-footer">
+          <div id="unity-logo-title-footer"></div>
+          <div id="unity-fullscreen-button"></div>
+          <div id="unity-build-title">movelp</div>
+        </div>
+      </div>
+
+      <section class="keiei-cta-area" aria-label="体験講座への申し込み">
+        <div class="keiei-cta-card">
+          <p class="keiei-cta-lead">経営心理士講座をまずは体験してみる</p>
+          <p class="keiei-cta-sub">
+            7つの展示ブースで全体像を確認したら、次は体験講座で実際の講義内容に触れてみてください。
+          </p>
+          <a
+            class="keiei-cta-button"
+            href="https://keiei-shinri.or.jp/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            体験講座に申し込む
+          </a>
+          <p class="keiei-cta-note">クリックすると公式サイトが別タブで開きます。</p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      var canvas = document.querySelector("#unity-canvas");
+
+      function unityShowBanner(msg, type) {
+        var warningBanner = document.querySelector("#unity-warning");
+        function updateBannerVisibility() {
+          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+        }
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() {
+            warningBanner.removeChild(div);
+            updateBannerVisibility();
+          }, 5000);
+        }
+        updateBannerVisibility();
+      }
+
+      var buildUrl = "Build";
+      var loaderUrl = buildUrl + "/keiei_shinri_lp_pc_build.loader.js";
+      var config = {
+        arguments: [],
+        dataUrl: buildUrl + "/keiei_shinri_lp_pc_build.data",
+        frameworkUrl: buildUrl + "/keiei_shinri_lp_pc_build.framework.js",
+        codeUrl: buildUrl + "/keiei_shinri_lp_pc_build.wasm",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "DefaultCompany",
+        productName: "movelp",
+        productVersion: "1.0",
+        showBanner: unityShowBanner,
+      };
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        document.querySelector("#unity-container").className = "unity-mobile";
+        canvas.className = "unity-mobile";
+      } else {
+        canvas.style.width = "844px";
+        canvas.style.height = "390px";
+      }
+
+      document.querySelector("#unity-loading-bar").style.display = "block";
+
+      var script = document.createElement("script");
+      script.src = loaderUrl;
+      script.onload = () => {
+        createUnityInstance(canvas, config, (progress) => {
+          document.querySelector("#unity-progress-bar-full").style.width = 100 * progress + "%";
+        }).then((unityInstance) => {
+          document.querySelector("#unity-loading-bar").style.display = "none";
+          document.querySelector("#unity-fullscreen-button").onclick = () => {
+            unityInstance.SetFullscreen(1);
+          };
+        }).catch((message) => {
+          alert(message);
+        });
+      };
+
+      document.body.appendChild(script);
+    </script>
+  </body>
+</html>
